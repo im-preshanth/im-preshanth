@@ -1,6 +1,6 @@
 ## Hi, I'm Preshanth
 
-Data engineer in Calgary with about 6 years in data and BI across energy, investment management, healthcare and banking. I build data pipelines and analytics with Azure Data Factory, Databricks, Snowflake, PySpark and SQL, and I hold a postgraduate certificate in Applied AI and Machine Learning (Conestoga College).
+Data engineer in Toronto with about 6 years in data and BI across energy, investment management, healthcare and banking. I build data pipelines and analytics with Azure Data Factory, Databricks, Snowflake, PySpark and SQL, and I hold a postgraduate certificate in Applied AI and Machine Learning (Conestoga College).
 
 ### Projects
 
